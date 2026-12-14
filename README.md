@@ -13,8 +13,8 @@ How is internet use associated with the share of ICT goods in total Swiss goods 
 
 The script includes two historical data series covering 21 years. Internet use is measured as a percentage of the population; ICT goods imports are measured as a percentage of total goods imports, not in CHF.
 
-- [World Bank / ITU: Individuals using the Internet (% of population)](https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CH) ([FRED data table](https://fred.stlouisfed.org/data/ITNETUSERP2CHE)).
-- [World Bank / UNCTAD: ICT goods imports (% of total goods imports)](https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN?locations=CH) ([historical table via IndexMundi](https://www.indexmundi.com/facts/switzerland/ict-goods-imports)).
+- [World Bank / ITU: Individuals using the Internet (% of population)](https://data.worldbank.org/indicator/IT.NET.USER.ZS) ([FRED data table](https://fred.stlouisfed.org/data/ITNETUSERP2CHE)).
+- [World Bank / UNCTAD: ICT goods imports (% of total goods imports)](https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN) ([historical table via IndexMundi](https://www.indexmundi.com/facts/switzerland/ict-goods-imports)).
 
 The embedded historical trade values are rounded to two decimal places; updated data releases may differ. No external data downloads are required.
 
