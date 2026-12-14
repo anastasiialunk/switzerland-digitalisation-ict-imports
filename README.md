@@ -2,7 +2,7 @@
 
 Exploratory data analysis in R, 2000–2020.
 
-**Author:** Anastasiia Lonkova  
+**Author:** Anastasiia Lunkova  
 **Course:** Introduction to R for Data Science & Computational Social Science, University of Lucerne
 
 ## Research question
