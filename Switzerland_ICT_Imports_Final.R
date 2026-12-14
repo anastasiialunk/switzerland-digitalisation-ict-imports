@@ -25,11 +25,11 @@ library(ggplot2)
 # Internet users (% of population): World Bank WDI, IT.NET.USER.ZS (ITU).
 # Published through FRED, series ITNETUSERP2CHE, table accessed 2026-12-14.
 # https://fred.stlouisfed.org/data/ITNETUSERP2CHE
-# https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CH
+# https://data.worldbank.org/indicator/IT.NET.USER.ZS
 # ICT goods imports (% of total goods imports): UNCTAD, WDI series
 # TM.VAL.ICTG.ZS.UN, historical table via IndexMundi, accessed 2026-12-14.
 # https://www.indexmundi.com/facts/switzerland/ict-goods-imports
-# https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN?locations=CH
+# https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN
 # The trade series is a historical snapshot rounded to two decimals;
 # updated WDI releases may revise these values. We use 2000-2020, the
 # complete overlapping period in the selected published trade table.
